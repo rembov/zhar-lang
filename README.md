@@ -77,7 +77,7 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1 examples\arrays.zhar -Run
 **Операторы:** `+ - * / %`, сравнения `= <> < <= > >=` (дают `1`/`0`), унарный `-`, скобки, индексация `a[i]`, поля `obj.x`, методы `obj.m(...)`. Пробелы и переводы строк не значимы: `x<-1 y<-2 ! x+y` — валидная программа.
 
 ```zhar
-# Классы, наследование, массивы и ввод
+# Classes, inheritance, arrays and input
 $ Animal {
     name str,
     ~ speak() -> str { ^ self.name + " ..." }
@@ -98,7 +98,7 @@ for a in animals { ! a.speak() }
 
 ! sum([1, 2, 3, 4])
 n <- input_int()
-! "Вы ввели: " + str(n)
+! "You typed: " + str(n)
 ```
 
 ### 🚀 Возможности
