@@ -1,0 +1,42 @@
+# Наследование, переопределение методов, super и виртуальные вызовы
+$ Animal {
+    name str,
+    sound str,
+    ~ speak() -> str {
+        ^ self.name + " says " + self.sound
+    }
+    ~ describe() -> str {
+        ^ "Animal: " + self.name
+    }
+}
+
+$ Dog : Animal {
+    breed str,
+    ~ speak() -> str {
+        ^ self.name + " barks (" + self.breed + ")"
+    }
+    ~ describe() -> str {
+        ^ super.describe() + ", dog"
+    }
+}
+
+$ Puppy : Dog {
+    ~ describe() -> str {
+        ^ super.describe() + ", puppy"
+    }
+}
+
+d Dog <- Dog("Rex", "woof", "lab")
+p Puppy <- Puppy("Tiny", "yip", "pug")
+a Animal <- d
+
+! d.speak()
+! p.speak()
+! a.describe()
+! d.describe()
+! p.describe()
+
+animals <- [d, p, Animal("Cow", "moo")]
+for x in animals {
+    ! x.speak()
+}

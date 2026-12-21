@@ -1,0 +1,8 @@
+# Ввод с клавиатуры: строка, целое, дробное
+name <- input()
+age <- input_int()
+height <- input_float()
+
+! "Привет, " + name + "!"
+! age + 1
+! height * 2

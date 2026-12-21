@@ -1,0 +1,19 @@
+# Функции и рекурсия
+~ fact(n int) -> int {
+    ? n <= 1 { ^ 1 }
+    ^ n * fact(n - 1)
+}
+
+~ fib(n int) -> int {
+    ? n < 2 { ^ n }
+    ^ fib(n - 1) + fib(n - 2)
+}
+
+~ max(a int, b int) -> int {
+    ? a > b { ^ a }
+    ^ b
+}
+
+! fact(10)
+! fib(15)
+! max(42, 17)

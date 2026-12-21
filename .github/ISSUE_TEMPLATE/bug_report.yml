@@ -1,0 +1,41 @@
+name: Bug report / Баг
+description: Сообщить об ошибке компилятора, рантайма или языка / Report a compiler, runtime or language bug
+title: "[bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо, что помогаете сделать Жар лучше! / Thanks for helping make Zhar better!
+  - type: textarea
+    id: what
+    attributes:
+      label: Что произошло / What happened
+      description: Опишите ошибку и что ожидалось / Describe the bug and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Минимальный пример / Minimal reproduction
+      description: Код на Жаре, который воспроизводит проблему / Zhar code that reproduces the issue
+      render: zhar
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Версия / Version
+      placeholder: v2.0.0
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: ОС / OS
+      placeholder: Windows 11 x64
+  - type: textarea
+    id: output
+    attributes:
+      label: Вывод компилятора и программы / Compiler and program output
+      render: text

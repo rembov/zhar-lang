@@ -1,0 +1,19 @@
+# Структуры и вложенные объекты
+& Point {
+    x int,
+    y int
+}
+
+& Segment {
+    a Point,
+    b Point
+}
+
+p Point <- Point(3, 4)
+! p.x * p.x + p.y * p.y
+
+s Segment <- Segment(Point(1, 2), Point(4, 6))
+! s.a.x
+! s.b.y
+s.a.x <- 10
+! s.a.x + s.b.y

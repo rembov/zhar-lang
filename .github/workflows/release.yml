@@ -1,0 +1,55 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Build release package (Windows x64)
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build compiler
+        shell: powershell
+        run: powershell -ExecutionPolicy Bypass -File .\build.ps1
+
+      - name: Run test suite
+        shell: powershell
+        run: python -u tests\run.py
+
+      - name: Prepare release archive
+        shell: powershell
+        run: |
+          $ver = "${{ github.ref_name }}"
+          if (-not $ver.StartsWith("v")) { $ver = "v2.0.0" }
+          $stage = "release\zhar-$ver-win64"
+          New-Item -ItemType Directory -Force -Path $stage | Out-Null
+          Copy-Item build\zhar.exe $stage\
+          Copy-Item build.ps1, README.md, SPEC.md, CHANGELOG.md, LICENSE $stage\
+          Copy-Item -Recurse src, examples, tools $stage\
+          Compress-Archive -Path "$stage\*" -DestinationPath "release\zhar-$ver-win64.zip" -Force
+          Get-ChildItem release
+
+      - name: Create GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          name: Жар ${{ github.ref_name }}
+          body_path: CHANGELOG.md
+          draft: false
+          prerelease: false
+          generate_release_notes: false
+          files: release/zhar-*-win64.zip
