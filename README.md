@@ -18,6 +18,15 @@
 
 ---
 
+> [!WARNING]
+> **zhar-lang (AI-generated experiment)**
+> This is a 100% AI-generated compiler experiment written out of boredom. I do not fully understand the generated FASM code, and it is not intended for production use. The goal was to test how far an AI agent can go in building a toy compiler from scratch. Use at your own risk.
+>
+> **zhar-lang (AI-generated experiment)**
+> Это на 100% сгенерированный ИИ эксперимент с компилятором, написанный от скуки. Я не до конца понимаю сгенерированный код на FASM, и проект не предназначен для продакшена. Цель была — проверить, как далеко ИИ-агент может зайти, создавая игрушечный компилятор с нуля. Используйте на свой страх и риск.
+
+---
+
 ## 🇷🇺 Русский
 
 > **Zhar** — это язык, в котором нет ни одного привычного ключевого слова: вместо `if`, `while`, `return` и `func` — глифы `?`, `@`, `^`, `~`. Компилятор написан на ассемблере **FASM (x86-64, Windows)**, без CRT и без линкера: `.zhar` → `.asm` → самостоятельный PE64-исполняемый файл. Вес компилятора — около **47 КБ**.
