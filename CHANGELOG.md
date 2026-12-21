@@ -1,6 +1,6 @@
 # Changelog
 
-Все заметные изменения языка Жар и его компилятора.
+Все заметные изменения языка Zhar и его компилятора.
 All notable changes to the Zhar language and its compiler.
 
 Формат основан на [Keep a Changelog](https://keepachangelog.com/ru/1.1.0/),
@@ -57,7 +57,7 @@ All notable changes to the Zhar language and its compiler.
 
 ## [1.0.0] — 2026-12-21
 
-Первый выпуск языка Жар.
+Первый выпуск языка Zhar.
 
 ### Added
 

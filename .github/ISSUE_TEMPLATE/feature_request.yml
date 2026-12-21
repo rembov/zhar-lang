@@ -14,7 +14,7 @@ body:
     id: solution
     attributes:
       label: Предложение / Proposal
-      description: Как это могло бы выглядеть в Жаре / How it could look in Zhar
+      description: Как это могло бы выглядеть в Zhar / How it could look in Zhar
       render: zhar
     validations:
       required: true

@@ -1,4 +1,4 @@
-# build.ps1 - сборка компилятора Жар и программ на нём.
+# build.ps1 - сборка компилятора Zhar и программ на нём.
 #   .\build.ps1                      -> только build\zhar.exe
 #   .\build.ps1 examples\fib.zhar    -> build\fib.asm + build\fib.exe
 #   .\build.ps1 examples\fib.zhar -Run

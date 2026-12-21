@@ -1,6 +1,6 @@
-# Участие в разработке Жара / Contributing to Zhar
+# Участие в разработке Zhar / Contributing to Zhar
 
-Спасибо, что хотите сделать **Жар** лучше! Проект открыт для идей, багов,
+Спасибо, что хотите сделать **Zhar** лучше! Проект открыт для идей, багов,
 тестов, примеров, документации и кода компилятора. / Thanks for wanting to make
 **Zhar** better! The project welcomes ideas, bug reports, tests, examples, docs
 and compiler code.
