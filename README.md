@@ -12,7 +12,7 @@
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-0078D6?style=flat-square&logo=windows&logoColor=white)](#-русский)
 [![Compiler](https://img.shields.io/badge/compiler-FASM%20x86--64-ff6b35?style=flat-square)](#-русский)
 
-[🇷🇺 Русский](#-русский) · [🇬🇧 English](#-english) · [📄 SPEC](SPEC.md) · [📦 Releases](https://github.com/rembov/zhar-lang/releases)
+[🇷🇺 Русский](#-русский) · [🇬🇧 English](#-english) · [📄 SPEC](SPEC.md) · [🤝 Contributing](CONTRIBUTING.md) · [📦 Releases](https://github.com/rembov/zhar-lang/releases)
 
 </div>
 
@@ -138,6 +138,8 @@ zhar-lang/
 ├─ README.md            этот файл
 ├─ SPEC.md              спецификация языка v2.0
 ├─ CHANGELOG.md         история изменений
+├─ CONTRIBUTING.md      как участвовать в разработке
+├─ CODE_OF_CONDUCT.md   кодекс поведения
 ├─ LICENSE              лицензия MIT
 ├─ build.ps1            сборка компилятора и программ
 ├─ src/
@@ -147,10 +149,11 @@ zhar-lang/
 │  ├─ expr.inc          выражения, вызовы, поля, методы, индексы, встроенные функции
 │  ├─ stmt.inc          операторы, функции, структуры, классы, наследование
 │  └─ templates.inc     шаблон выходной программы: рантайм, куча, строки, массивы
+├─ docs/ARCHITECTURE.md устройство компилятора и рецепты для контрибьюторов
 ├─ examples/            14 примеров на Жаре
 ├─ tests/run.py         105 сквозных тестов: компиляция → FASM → запуск → сверка
 ├─ tools/fasm/          FASM 1.73.35 (FASM.EXE + LICENSE.TXT)
-└─ .github/workflows/   CI-сборка и тесты на Windows
+└─ .github/             CI, релизный workflow, шаблоны issue и PR
 ```
 
 ### ⚠️ Ограничения v2.0
@@ -165,6 +168,16 @@ zhar-lang/
 - Ввод/вывод строк побайтовый: кодировка консоли не преобразуется.
 
 </details>
+
+### 🤝 Участие
+
+Жар открыт для вклада сообщества: баги, идеи, тесты, примеры, документация и код компилятора.
+
+- 📖 Начните с [CONTRIBUTING.md](CONTRIBUTING.md) — там описаны сборка, стиль кода, чек-лист PR и идеи задач.
+- 🏗 Если собираетесь менять компилятор или рантайм — загляните в [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+- 🐛 Нашли баг или есть идея? Откройте [Issue](https://github.com/rembov/zhar-lang/issues) или сразу [Pull Request](https://github.com/rembov/zhar-lang/pulls).
+- ⭐ Понравился проект — поставьте звезду, это помогает найти новых контрибьюторов.
+- 🤗 Общаемся по [Кодексу поведения](CODE_OF_CONDUCT.md).
 
 ### 👤 Автор
 
@@ -294,6 +307,8 @@ zhar-lang/
 ├─ README.md            this file
 ├─ SPEC.md              language specification v2.0
 ├─ CHANGELOG.md         changelog
+├─ CONTRIBUTING.md      how to contribute
+├─ CODE_OF_CONDUCT.md   code of conduct
 ├─ LICENSE              MIT license
 ├─ build.ps1            builds the compiler and programs
 ├─ src/
@@ -303,10 +318,11 @@ zhar-lang/
 │  ├─ expr.inc          expressions, calls, fields, methods, indices, builtins
 │  ├─ stmt.inc          statements, functions, structs, classes, inheritance
 │  └─ templates.inc     output program template: runtime, heap, strings, arrays
+├─ docs/ARCHITECTURE.md compiler internals and contributor recipes
 ├─ examples/            14 Zhar examples
 ├─ tests/run.py         105 end-to-end tests: compile → FASM → run → compare
 ├─ tools/fasm/          FASM 1.73.35 (FASM.EXE + LICENSE.TXT)
-└─ .github/workflows/   CI build and tests on Windows
+└─ .github/             CI, release workflow, issue and PR templates
 ```
 
 ### ⚠️ Limitations of v2.0
@@ -321,6 +337,16 @@ zhar-lang/
 - String I/O is byte-oriented: console encoding is not converted.
 
 </details>
+
+### 🤝 Contributing
+
+Zhar welcomes community contributions: bug reports, ideas, tests, examples, docs and compiler code.
+
+- 📖 Start with [CONTRIBUTING.md](CONTRIBUTING.md) — build steps, code style, PR checklist and task ideas.
+- 🏗 Planning to change the compiler or runtime? See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+- 🐛 Found a bug or have an idea? Open an [Issue](https://github.com/rembov/zhar-lang/issues) or send a [Pull Request](https://github.com/rembov/zhar-lang/pulls).
+- ⭐ Enjoying the project? Give it a star — it helps more contributors find Zhar.
+- 🤗 We follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ### 👤 Author
 

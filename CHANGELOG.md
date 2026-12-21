@@ -37,6 +37,8 @@ All notable changes to the Zhar language and its compiler.
 - **Примеры**: `arrays`, `floats`, `inheritance`, `sort`, `input` (всего 14).
 - **Документация**: `SPEC.md` v2.0, двуязычный `README.md`, `CHANGELOG.md`,
   лицензия MIT, CI и релизный workflow GitHub Actions.
+- **Для контрибьюторов**: `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`,
+  `docs/ARCHITECTURE.md`, шаблоны issue и Pull Request.
 - **Тесты**: 105 сквозных тестов (компиляция → FASM → запуск → сверка вывода),
   включая ввод через stdin, ошибки компиляции и ошибки времени выполнения.
 

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Задать вопрос / Ask a question
+    url: https://github.com/rembov/zhar-lang/issues/new
+    about: Вопросы о языке, компиляторе и участии в разработке / Questions about the language, compiler and contributing
